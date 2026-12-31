@@ -1,0 +1,74 @@
+path	bytes	claim_classes	full_condition
+references/academic-writing.md	576	需判断	no-reader-open
+references/architect.md	556	需判断	no-reader-open
+references/arena.md	628	需判断	no-reader-open
+references/authoring-a-skill.md	505	需判断	no-reader-open
+references/automate-me.md	660	需判断	no-reader-open
+references/autonomous-run.md	628	需判断	no-reader-open
+references/autopilot-full.md	543	需判断	no-reader-open
+references/autopilot-stack.md	435	需判断	reader-open
+references/babysit.md	682	需判断	reader-open
+references/benchmark-checklist.md	707	可执行检查 / 需判断	no-reader-open
+references/benny.md	626	需判断	no-reader-open
+references/blast-radius.md	487	需判断	no-reader-open
+references/bro.md	194	需判断	no-reader-open
+references/bug-fix.md	743	需判断	no-reader-open
+references/citation-verification.md	590	需判断	no-reader-open
+references/correct.md	375	需判断	no-reader-open
+references/create-formal-verification-skill.md	585	需判断	no-reader-open
+references/create-verification-skill.md	603	需判断	no-reader-open
+references/data-analysis.md	575	需判断	no-reader-open
+references/eval.md	886	需判断	no-reader-open
+references/feature.md	596	需判断	no-reader-open
+references/figure-it-out.md	465	需判断	no-reader-open
+references/hillclimb.md	727	需判断	no-reader-open
+references/how.md	382	需判断	no-reader-open
+references/in-your-own-words.md	223	需判断	no-reader-open
+references/index.md	4123	重复的路由提示 / 可执行检查 / 需判断	reader-open
+references/interrogate.md	629	需判断	no-reader-open
+references/investigation.md	465	需判断	no-reader-open
+references/ketchup-video.md	341	需判断	no-reader-open
+references/ketchup.md	282	需判断	no-reader-open
+references/literature-review.md	618	需判断	no-reader-open
+references/local.md	1685	需判断	no-reader-open
+references/maintain-formal-verification-skill.md	458	需判断	no-reader-open
+references/maintain-verification-skill.md	443	需判断	no-reader-open
+references/make-bot-ui.md	542	需判断	no-reader-open
+references/multi-phase-plan.md	476	需判断	no-reader-open
+references/no-comments.md	402	需判断	no-reader-open
+references/no-prose.md	1738	可执行检查 / 需判断	no-reader-open
+references/opening-a-pr.md	538	需判断	no-reader-open
+references/paper-reading.md	484	需判断	no-reader-open
+references/pause-safely.md	586	需判断	no-reader-open
+references/peer-review.md	518	需判断	no-reader-open
+references/perf-issue.md	579	需判断	no-reader-open
+references/poteto-help.md	418	需判断	no-reader-open
+references/principles.md	3422	可执行检查 / 需判断	no-reader-open
+references/prototype.md	445	需判断	no-reader-open
+references/recall.md	642	可执行检查 / 需判断	no-reader-open
+references/refactoring.md	569	需判断	no-reader-open
+references/reflect.md	396	需判断	no-reader-open
+references/reframe.md	285	需判断	no-reader-open
+references/research-design.md	543	需判断	no-reader-open
+references/research-proposal.md	479	需判断	no-reader-open
+references/research-reproduction.md	539	需判断	no-reader-open
+references/runtime-forensics.md	559	需判断	no-reader-open
+references/session-pickup.md	471	需判断	no-reader-open
+references/setup-pstack.md	468	可执行检查 / 需判断	no-reader-open
+references/sharpen.md	285	需判断	no-reader-open
+references/shipping.md	1456	可执行检查 / 需判断	reader-open
+references/show-me-your-work.md	506	可执行检查 / 需判断	no-reader-open
+references/statechart.md	920	需判断	no-reader-open
+references/statistical-validation.md	545	需判断	no-reader-open
+references/swarm.md	523	需判断	no-reader-open
+references/tdd.md	386	需判断	no-reader-open
+references/teach.md	336	需判断	no-reader-open
+references/technical-writing.md	376	需判断	no-reader-open
+references/trace-forensics.md	519	需判断	no-reader-open
+references/typescript-best-practices.md	432	需判断	no-reader-open
+references/unslop.md	290	需判断	no-reader-open
+references/visual-parity.md	503	需判断	no-reader-open
+references/why.md	359	需判断	no-reader-open
+references/workers.md	1170	需判断	no-reader-open
+references/worktree-cleanup.md	632	需判断	no-reader-open
+SKILL.md	4175	重复的路由提示 / 可执行检查 / 需判断	reader-open

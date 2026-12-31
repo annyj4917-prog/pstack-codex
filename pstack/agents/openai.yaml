@@ -1,0 +1,4 @@
+interface:
+  display_name: "pstack · Codex"
+  short_description: "按任务调度工程与科研流程，用实际结果验证改动并保留证据"
+  default_prompt: "用 $pstack 排查这个问题，先复现，再修复并用相同条件验证。"

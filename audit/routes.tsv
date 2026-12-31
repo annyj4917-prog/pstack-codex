@@ -1,0 +1,88 @@
+kind	id	upstream	upstream_bytes	codex_relative	codex_file_bytes	scope	note
+agent	comment-sicko	agents/comment-sicko.md	2219	references/workers.md	1170	宿主或行为差异	仅提供角色说明，未注册 Cursor 专属代理
+agent	poteto-agent	agents/poteto-agent.md	1350	references/workers.md	1170	宿主或行为差异	仅提供角色说明，未注册 Cursor 专属代理
+benny	reproduce-and-fix-issues	automations/benny/skills/reproduce-and-fix-issues/SKILL.md	14225	references/benny.md	626	宿主或行为差异	仅提供手动分流，不创建 Slack 自动化
+benny	setup-benny	automations/benny/skills/setup-benny/SKILL.md	13984	references/benny.md	626	宿主或行为差异	仅提供手动分流，不创建 Slack 自动化
+benny	triage-issue-reports	automations/benny/skills/triage-issue-reports/SKILL.md	10307	references/benny.md	626	宿主或行为差异	仅提供手动分流，不创建 Slack 自动化
+skill	architect	skills/architect/SKILL.md	722	references/architect.md	556	指导改写	按原目的改写，未证明行为等价
+skill	arena	skills/arena/SKILL.md	4601	references/arena.md	628	宿主或行为差异	允许隔离方案或串行比较，无固定多厂商交叉评审
+skill	automate-me	skills/automate-me/SKILL.md	7270	references/automate-me.md	660	宿主或行为差异	按主题生成待确认草案，不自动改写配置
+skill	benchmark-checklist	skills/benchmark-checklist/SKILL.md	4967	references/benchmark-checklist.md	707	指导改写	按原目的改写，未证明行为等价
+skill	blast-radius	skills/blast-radius/SKILL.md	3819	references/blast-radius.md	487	指导改写	按原目的改写，未证明行为等价
+skill	bro	skills/bro/SKILL.md	267	references/bro.md	194	指导改写	按原目的改写，未证明行为等价
+skill	correct	skills/correct/SKILL.md	2478	references/correct.md	375	宿主或行为差异	保留错误样例和检查优先级，按项目实现
+skill	create-formal-verification-skill	skills/create-formal-verification-skill/SKILL.md	5626	references/create-formal-verification-skill.md	585	宿主或行为差异	流程指导，依赖本地验证器及项目建模
+skill	create-verification-skill	skills/create-verification-skill/SKILL.md	6533	references/create-verification-skill.md	603	宿主或行为差异	按项目生成，无预装控制端
+skill	figure-it-out	skills/figure-it-out/SKILL.md	4084	references/figure-it-out.md	465	宿主或行为差异	按目标设计临时检查，无平台循环
+skill	how	skills/how/SKILL.md	1207	references/how.md	382	指导改写	按原目的改写，未证明行为等价
+skill	in-your-own-words	skills/in-your-own-words/SKILL.md	315	references/in-your-own-words.md	223	指导改写	按原目的改写，未证明行为等价
+skill	interrogate	skills/interrogate/SKILL.md	2314	references/interrogate.md	629	宿主或行为差异	只读反例审查，无固定跨厂商面板
+skill	ketchup-video	skills/ketchup-video/SKILL.md	3887	references/ketchup-video.md	341	宿主或行为差异	依赖视频工具，缺失时仅给字幕及分镜
+skill	ketchup	skills/ketchup/SKILL.md	6426	references/ketchup.md	282	指导改写	按原目的改写，未证明行为等价
+skill	maintain-formal-verification-skill	skills/maintain-formal-verification-skill/SKILL.md	7012	references/maintain-formal-verification-skill.md	458	宿主或行为差异	流程指导，未集成云端维护任务
+skill	maintain-verification-skill	skills/maintain-verification-skill/SKILL.md	4922	references/maintain-verification-skill.md	443	宿主或行为差异	手动触发，缺少后台维护与自动 PR
+skill	make-bot-ui	skills/make-bot-ui/SKILL.md	4649	references/make-bot-ui.md	542	宿主或行为差异	本地模拟，未接入 Grok webhook、Tailscale
+skill	no-comments	skills/no-comments/SKILL.md	2668	references/no-comments.md	402	宿主或行为差异	注释审查角色，不注册 Comment Sicko 子代理
+skill	no-prose	skills/no-prose/SKILL.md	4332	references/no-prose.md	1738	宿主或行为差异	保留审计协议与离线汇总，未自动录制宿主轨迹
+skill	poteto-help	skills/poteto-help/SKILL.md	15960	references/poteto-help.md	418	宿主或行为差异	中文模式索引取代 Cursor 菜单与示例
+skill	poteto-mode	skills/poteto-mode/SKILL.md	11238	SKILL.md	4175	宿主或行为差异	单入口调度。无 Cursor 粘性状态、固定模型或默认开 PR
+playbook	authoring-a-skill	skills/poteto-mode/playbooks/authoring-a-skill.md	831	references/authoring-a-skill.md	505	宿主或行为差异	用 Codex skill-creator，未自动开 PR
+playbook	autonomous-run	skills/poteto-mode/playbooks/autonomous-run.md	1977	references/autonomous-run.md	628	宿主或行为差异	有界执行，未安装循环唤醒服务
+playbook	autopilot-full	skills/poteto-mode/playbooks/autopilot-full.md	6832	references/autopilot-full.md	543	宿主或行为差异	依赖授权和宿主，未验证多 PR 自动交付
+playbook	autopilot-stack	skills/poteto-mode/playbooks/autopilot-stack.md	854	references/autopilot-stack.md	435	宿主或行为差异	保留依赖与停在审阅的语义，不集成 Graphite
+playbook	babysit	skills/poteto-mode/playbooks/babysit.md	1798	references/babysit.md	682	宿主或行为差异	状态检查流程，不含 watch-pr 的持续网络轮询
+playbook	bug-fix	skills/poteto-mode/playbooks/bug-fix.md	2347	references/bug-fix.md	743	宿主或行为差异	保留复现、定位、复测，不强制分开提交和开 PR
+playbook	eval	skills/poteto-mode/playbooks/eval.md	4185	references/eval.md	886	宿主或行为差异	可设计实验和汇总，独立执行环境与盲评者需另提供
+playbook	feature	skills/poteto-mode/playbooks/feature.md	2800	references/feature.md	596	宿主或行为差异	分解与实测，未强制委派和自动提 PR
+playbook	hillclimb	skills/poteto-mode/playbooks/hillclimb.md	4466	references/hillclimb.md	727	宿主或行为差异	按目标和预算逐轮验证，无每次自动提交
+playbook	investigation	skills/poteto-mode/playbooks/investigation.md	920	references/investigation.md	465	指导改写	按原目的改写，未证明行为等价
+playbook	multi-phase-plan	skills/poteto-mode/playbooks/multi-phase-plan.md	1539	references/multi-phase-plan.md	476	宿主或行为差异	用户同时要求实施时继续执行
+playbook	opening-a-pr	skills/poteto-mode/playbooks/opening-a-pr.md	845	references/opening-a-pr.md	538	宿主或行为差异	仅在用户要求且有权限时开 PR
+playbook	pause-safely	skills/poteto-mode/playbooks/pause-safely.md	1135	references/pause-safely.md	586	宿主或行为差异	交接说明，不自动提交未完成改动
+playbook	perf-issue	skills/poteto-mode/playbooks/perf-issue.md	1539	references/perf-issue.md	579	宿主或行为差异	同条件前后对照，依赖可用采样工具
+playbook	prototype	skills/poteto-mode/playbooks/prototype.md	2161	references/prototype.md	445	宿主或行为差异	隔离候选，按授权使用外部资料和协作
+playbook	refactoring	skills/poteto-mode/playbooks/refactoring.md	3243	references/refactoring.md	569	宿主或行为差异	保留等价回放，不自动重写 Git 历史
+playbook	runtime-forensics	skills/poteto-mode/playbooks/runtime-forensics.md	1287	references/runtime-forensics.md	559	宿主或行为差异	按宿主可采集信号操作
+playbook	session-pickup	skills/poteto-mode/playbooks/session-pickup.md	1755	references/session-pickup.md	471	宿主或行为差异	从相关索引与工作区恢复，不读 Cursor 私有记录
+playbook	shipping	skills/poteto-mode/playbooks/shipping.md	4428	references/shipping.md	1456	宿主或行为差异	快照核对，未检查独立验证者身份或跨 rebase 的 patch-id
+playbook	trace-forensics	skills/poteto-mode/playbooks/trace-forensics.md	1840	references/trace-forensics.md	519	宿主或行为差异	读取已有采样，依赖格式解析器
+playbook	visual-parity	skills/poteto-mode/playbooks/visual-parity.md	1197	references/visual-parity.md	503	宿主或行为差异	需要可用截图及对比环境，不提供控制插件
+playbook	worktree-cleanup	skills/poteto-mode/playbooks/worktree-cleanup.md	2920	references/worktree-cleanup.md	632	宿主或行为差异	保守审阅流程，无原 shell 脚本和模拟器回收
+principle	principle-attack-the-premise	skills/principle-attack-the-premise/SKILL.md	958	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-boundary-discipline	skills/principle-boundary-discipline/SKILL.md	911	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-build-the-lever	skills/principle-build-the-lever/SKILL.md	1127	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-encode-lessons-in-structure	skills/principle-encode-lessons-in-structure/SKILL.md	558	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-exhaust-the-design-space	skills/principle-exhaust-the-design-space/SKILL.md	395	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-experience-first	skills/principle-experience-first/SKILL.md	1184	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-explain-the-number	skills/principle-explain-the-number/SKILL.md	1200	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-fix-root-causes	skills/principle-fix-root-causes/SKILL.md	1060	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-foundational-thinking	skills/principle-foundational-thinking/SKILL.md	807	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-guard-the-context-window	skills/principle-guard-the-context-window/SKILL.md	519	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-laziness-protocol	skills/principle-laziness-protocol/SKILL.md	552	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-make-operations-idempotent	skills/principle-make-operations-idempotent/SKILL.md	1052	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-migrate-callers-then-delete-legacy-apis	skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md	637	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-minimize-reader-load	skills/principle-minimize-reader-load/SKILL.md	1004	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-model-the-domain	skills/principle-model-the-domain/SKILL.md	1035	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-never-block-on-the-human	skills/principle-never-block-on-the-human/SKILL.md	910	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-outcome-oriented-execution	skills/principle-outcome-oriented-execution/SKILL.md	1078	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-prove-it-works	skills/principle-prove-it-works/SKILL.md	768	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-redesign-from-first-principles	skills/principle-redesign-from-first-principles/SKILL.md	758	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-separate-before-serializing-shared-state	skills/principle-separate-before-serializing-shared-state/SKILL.md	947	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-sequence-verifiable-units	skills/principle-sequence-verifiable-units/SKILL.md	883	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-subtract-before-you-add	skills/principle-subtract-before-you-add/SKILL.md	909	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-test-behavior-not-implementation	skills/principle-test-behavior-not-implementation/SKILL.md	1408	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+principle	principle-type-system-discipline	skills/principle-type-system-discipline/SKILL.md	1036	references/principles.md	3422	合并原则	合并为判断提示，不逐字移植
+skill	recall	skills/recall/SKILL.md	5176	references/recall.md	642	宿主或行为差异	可选本地索引，未抓取 Cursor 会话或全局记录
+skill	reflect	skills/reflect/SKILL.md	1396	references/reflect.md	396	宿主或行为差异	输出候选改动，不直接写插件缓存
+skill	reframe	skills/reframe/SKILL.md	1330	references/reframe.md	285	指导改写	按原目的改写，未证明行为等价
+skill	setup-pstack	skills/setup-pstack/SKILL.md	8751	references/setup-pstack.md	468	宿主或行为差异	只检查本地能力，不持久化角色到模型的分配
+skill	sharpen	skills/sharpen/SKILL.md	816	references/sharpen.md	285	指导改写	按原目的改写，未证明行为等价
+skill	show-me-your-work	skills/show-me-your-work/SKILL.md	6522	references/show-me-your-work.md	506	宿主或行为差异	本地 JSONL 代替 TSV 和 shell 记录器
+skill	statechart	skills/statechart/SKILL.md	13297	references/statechart.md	920	宿主或行为差异	保留执行引擎，禁用自动装依赖，未做实时证明
+skill	swarm	skills/swarm/SKILL.md	2718	references/swarm.md	523	宿主或行为差异	按授权分工，未实现原版任务调度器和后台回调
+skill	tdd	skills/tdd/SKILL.md	3143	references/tdd.md	386	指导改写	按原目的改写，未证明行为等价
+skill	teach	skills/teach/SKILL.md	5370	references/teach.md	336	指导改写	按原目的改写，未证明行为等价
+skill	technical-writing	skills/technical-writing/SKILL.md	4437	references/technical-writing.md	376	指导改写	按原目的改写，未证明行为等价
+skill	typescript-best-practices	skills/typescript-best-practices/SKILL.md	2765	references/typescript-best-practices.md	432	指导改写	按原目的改写，未证明行为等价
+skill	unslop	skills/unslop/SKILL.md	2380	references/unslop.md	290	指导改写	按原目的改写，未证明行为等价
+skill	why	skills/why/SKILL.md	551	references/why.md	359	宿主或行为差异	按权限查证，未自动并行扫描各数据源

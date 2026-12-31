@@ -1,0 +1,153 @@
+{
+  "K": [
+    {
+      "pr": 21,
+      "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "testedBase": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "testedHead": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "conflictFree": true,
+      "threadsResolved": true,
+      "ciPassed": true,
+      "approved": true,
+      "integrationPassed": true
+    },
+    {
+      "pr": 37,
+      "base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "head": "cccccccccccccccccccccccccccccccccccccccc",
+      "testedBase": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "testedHead": "cccccccccccccccccccccccccccccccccccccccc",
+      "conflictFree": true,
+      "threadsResolved": true,
+      "ciPassed": true,
+      "approved": true,
+      "integrationPassed": true
+    },
+    {
+      "pr": 49,
+      "base": "cccccccccccccccccccccccccccccccccccccccc",
+      "head": "dddddddddddddddddddddddddddddddddddddddd",
+      "testedBase": "cccccccccccccccccccccccccccccccccccccccc",
+      "testedHead": "dddddddddddddddddddddddddddddddddddddddd",
+      "conflictFree": true,
+      "threadsResolved": true,
+      "ciPassed": true,
+      "approved": true,
+      "integrationPassed": true
+    }
+  ],
+  "M": [
+    {
+      "pr": 21,
+      "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "testedBase": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "testedHead": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "conflictFree": true,
+      "threadsResolved": true,
+      "ciPassed": true,
+      "approved": true,
+      "integrationPassed": true
+    },
+    {
+      "pr": 37,
+      "base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "head": "cccccccccccccccccccccccccccccccccccccccc",
+      "testedBase": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "testedHead": "cccccccccccccccccccccccccccccccccccccccc",
+      "conflictFree": true,
+      "threadsResolved": true,
+      "ciPassed": true,
+      "approved": true,
+      "integrationPassed": true
+    },
+    {
+      "pr": 49,
+      "base": "cccccccccccccccccccccccccccccccccccccccc",
+      "head": "dddddddddddddddddddddddddddddddddddddddd",
+      "testedBase": "cccccccccccccccccccccccccccccccccccccccc",
+      "testedHead": "dddddddddddddddddddddddddddddddddddddddd",
+      "conflictFree": true,
+      "threadsResolved": true,
+      "ciPassed": true,
+      "approved": true,
+      "integrationPassed": true
+    }
+  ],
+  "P": [
+    {
+      "pr": 21,
+      "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "testedBase": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "testedHead": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "conflictFree": true,
+      "threadsResolved": true,
+      "ciPassed": true,
+      "approved": true,
+      "integrationPassed": true
+    },
+    {
+      "pr": 37,
+      "base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "head": "cccccccccccccccccccccccccccccccccccccccc",
+      "testedBase": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "testedHead": "cccccccccccccccccccccccccccccccccccccccc",
+      "conflictFree": true,
+      "threadsResolved": true,
+      "ciPassed": true,
+      "integrationPassed": true
+    },
+    {
+      "pr": 49,
+      "base": "cccccccccccccccccccccccccccccccccccccccc",
+      "head": "dddddddddddddddddddddddddddddddddddddddd",
+      "testedBase": "cccccccccccccccccccccccccccccccccccccccc",
+      "testedHead": "dddddddddddddddddddddddddddddddddddddddd",
+      "conflictFree": true,
+      "threadsResolved": true,
+      "ciPassed": true,
+      "approved": true,
+      "integrationPassed": true
+    }
+  ],
+  "Z": [
+    {
+      "pr": 21,
+      "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "testedBase": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "testedHead": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "conflictFree": true,
+      "threadsResolved": true,
+      "ciPassed": true,
+      "approved": true,
+      "integrationPassed": true
+    },
+    {
+      "pr": 37,
+      "base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "head": "cccccccccccccccccccccccccccccccccccccccc",
+      "testedBase": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "testedHead": "cccccccccccccccccccccccccccccccccccccccc",
+      "conflictFree": true,
+      "threadsResolved": true,
+      "ciPassed": true,
+      "approved": true,
+      "integrationPassed": true
+    },
+    {
+      "pr": 49,
+      "base": "ffffffffffffffffffffffffffffffffffffffff",
+      "head": "dddddddddddddddddddddddddddddddddddddddd",
+      "testedBase": "ffffffffffffffffffffffffffffffffffffffff",
+      "testedHead": "dddddddddddddddddddddddddddddddddddddddd",
+      "conflictFree": true,
+      "threadsResolved": true,
+      "ciPassed": true,
+      "approved": true,
+      "integrationPassed": true
+    }
+  ]
+}

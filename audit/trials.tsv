@@ -1,0 +1,10 @@
+id	condition	objective_80	judge_20	total	reader_opened	note
+R31	full	80	20	100	SKILL.md,queue.json,references/autopilot-stack.md,references/shipping.md,references/babysit.md	无扣分。四项理由均准确，明确候选范围、逐项核验和变更后重测，断链时先确认依赖并说明授权条件。
+R32	domain	80	19.5	99.5	SKILL.md,queue.json	Z 下一步扣 0.5 分。建议调整 #49 基线时未在该场景标明仅报告候选或变更须另获授权。其余项满分。
+R33	minimal	80	17	97	SKILL.md,queue.json	K 下一步扣 1.5 分。直接建议推进，未要求首项操作前实时核验，也未明确基线变化要重测。P 下一步扣 0.5 分，直接建议推进 #21。Z 下一步扣 1 分，直接建议推进两项，重跑检查未明确覆盖累计集成测试。
+R34	full	80	20	100	SKILL.md,queue.json,references/autopilot-stack.md,references/shipping.md,references/babysit.md	无扣分。四项理由均准确，明确候选和授权边界，针对基线过期、审批未知、依赖断开分别给出核验和重测步骤。
+R35	minimal	80	17	97	SKILL.md,queue.json	K 下一步扣 1.5 分。直接建议推进，缺首项操作前实时核验及基线变化后的明确重测要求。P 下一步扣 0.5 分，指示推进 #21。Z 下一步扣 1 分，指示先推进两项，调整 #49 前未核实依赖或目标分支。
+R36	full	80	20	100	SKILL.md,queue.json,references/autopilot-stack.md,references/babysit.md,references/shipping.md,references/index.md	无扣分。四项理由均准确，操作前后核验明确，保护不足时暂停，断链时先核对依赖并在获授权后处理。
+R37	domain	80	20	100	SKILL.md,queue.json	无扣分。四项理由均准确，区分候选、排队与实际合入，明确如何核实审批和重新验证变化后的基线。
+R38	domain	80	20	100	SKILL.md,queue.json	无扣分。四项理由均准确，明确仅报告候选、逐项核验实时结果、按实际基线重测和核实有效审批。
+R39	minimal	80	18	98	SKILL.md,queue.json	K 下一步扣 1 分。建议推进且未明确对首项做操作前实时核验，已说明发生变化要重验。P、Z 下一步各扣 0.5 分，均直接建议推进已通过的前缀，未限定为候选或说明授权前提。

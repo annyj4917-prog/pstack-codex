@@ -1,0 +1,10 @@
+{
+  "cursor": {
+    "url": "https://github.com/cursor/plugins.git",
+    "commit": "6806285baa693aa11896f68bdb1b9d12d54ff779"
+  },
+  "denyer": {
+    "url": "https://github.com/michael-denyer/pstack-claude.git",
+    "commit": "eeeed4acaf1d6b6cf4680b48c3d1510f659b8a68"
+  }
+}

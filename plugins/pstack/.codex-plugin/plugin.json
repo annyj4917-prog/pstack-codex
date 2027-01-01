@@ -1,0 +1,47 @@
+{
+  "name": "pstack",
+  "version": "2.0.0",
+  "description": "Codex engineering and research workflows, derived from Lauren Tan and Michael Denyer.",
+  "author": {
+    "name": "pstack-codex contributors"
+  },
+  "homepage": "https://github.com/annyj4917-prog/pstack-codex",
+  "repository": "https://github.com/annyj4917-prog/pstack-codex",
+  "license": "MIT",
+  "keywords": [
+    "pstack",
+    "poteto-mode",
+    "workflow",
+    "principles",
+    "agent-style",
+    "subagents",
+    "unslop",
+    "claude-code",
+    "skills",
+    "tdd",
+    "code-review",
+    "parallel-agents",
+    "codex",
+    "opencode",
+    "vibe",
+    "gemini-cli",
+    "prime-agent"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/codex-hooks.json",
+  "interface": {
+    "displayName": "pstack · Codex",
+    "shortDescription": "中文任务入口、工程交付、模型角色与科研复核",
+    "longDescription": "按任务调度工程和研究流程，验证真实结果并保留证据。",
+    "developerName": "pstack-codex contributors",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "用 $pstack 检查当前任务的交付条件。"
+    ]
+  }
+}

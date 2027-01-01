@@ -1,1 +1,2 @@
 aa1a7971fb09b51b3529cc5a17bbd9d74df2d5f1e56e98c8f8f8c5a47c9625d1  pstack-codex-1.0.1.zip
+7cdb9e4dfa2333019d19a0784e4c8e29159ac64f4e7e826be7b542f77d7701f2  pstack-codex-2.0.0.zip

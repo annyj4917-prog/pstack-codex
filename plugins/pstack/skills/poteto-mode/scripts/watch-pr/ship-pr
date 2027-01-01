@@ -1,0 +1,2 @@
+#!/usr/bin/env node
+import("../../../../runtime/ship.mjs").catch(error=>{console.error(error.message);process.exitCode=2});
